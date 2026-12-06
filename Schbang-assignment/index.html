@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Discover Crompton products for everyday comfort, explore the range, and find products suited to your home."
+    />
+    <title>Crompton — Amazing every day</title>
+    <script type="module" crossorigin src="/Schbang-assignment/assets/index-D4P7Ythz.js"></script>
+    <link rel="stylesheet" crossorigin href="/Schbang-assignment/assets/index-BnhY55e7.css">
+  </head>
+  <body class="lime">
+    <div class="site-loader" id="site-loader" role="status" aria-label="Loading Crompton experience">
+      <video class="site-loader-animation" autoplay muted playsinline aria-hidden="true">
+        <source src="/Schbang-assignment/assets/crompton-logo-loader.webm" type="video/webm" />
+        <source src="/Schbang-assignment/assets/crompton-logo-loader.mp4" type="video/mp4" />
+      </video>
+      <span class="site-loader-progress" id="site-loader-progress" aria-live="polite">0%</span>
+    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="header-shell">
+        <a class="brand" href="#top" aria-label="Crompton home">
+          <img
+            src="https://www.crompton.co.in/cdn/shop/files/FINAL_LOGO_crompton_new.webp?width=220"
+            alt="Crompton"
+            width="156"
+            height="42"
+          />
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <button id="shop-menu-toggle" class="nav-link" type="button" aria-expanded="false" aria-controls="mega-menu">
+            Shop <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"></path></svg>
+          </button>
+          <a class="nav-link" href="#about">Our story</a>
+          <a class="nav-link" href="#care">Support</a>
+        </nav>
+        <div class="header-actions">
+          <button id="open-search" class="icon-link" type="button" aria-label="Search Crompton products">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m16 16 4.2 4.2"></path></svg>
+            <span>Search</span>
+          </button>
+          <button id="open-mobile-menu" class="mobile-menu-button" type="button" aria-label="Open navigation" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mega-menu" class="mega-menu" hidden></div>
+    </header>
+
+    <main id="main">
+      <section class="cinematic-hero lime" id="cinematic-hero" data-theme="dark" aria-labelledby="hero-title">
+        <div class="cinematic-stage">
+          <div class="cinematic-video-frame">
+            <video
+              class="cinematic-video"
+              id="cinematic-video"
+              muted
+              playsinline
+              preload="metadata"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+              <source src="/Schbang-assignment/assets/crompton-hero.webm" type="video/webm" />
+              <source src="/Schbang-assignment/assets/crompton-hero.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="cinematic-shade" aria-hidden="true"></div>
+          <div class="cinematic-scroll-cue" id="cinematic-scroll-cue" aria-hidden="true">
+            <span>Scroll to explore</span>
+            <svg viewBox="0 0 20 20" focusable="false"><path d="M10 3v13m-5-5 5 5 5-5"></path></svg>
+          </div>
+          <div class="cinematic-narrative" aria-hidden="true">
+            <p class="cinematic-statement is-current" data-story-line="0">A home is more than just a space.</p>
+            <p class="cinematic-statement" data-story-line="1">It's everything that makes it feel like home.</p>
+            <p class="cinematic-statement" data-story-line="2">Thoughtfully brought together. Amazing every day.</p>
+          </div>
+          <div class="sr-only" id="hero-story-accessible">
+            <h1 id="hero-title">A home is more than just a space.</h1>
+            <p>It's everything that makes it feel like home.</p>
+            <p>Thoughtfully brought together. Amazing every day.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories-section" id="categories" aria-labelledby="categories-title">
+        <div class="section-heading-row">
+          <div class="section-intro">
+            <h2 id="categories-title">Everything you need, all in one place.</h2>
+            <p>Discover Crompton's extensive range of electricals and home<br class="desktop-copy-break" /> appliances, designed for the many ways we live.</p>
+          </div>
+          <a class="text-link" href="https://www.crompton.co.in/" target="_blank" rel="noopener noreferrer">View all categories <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="category-rail">
+          <div id="category-grid" class="category-track" role="list" tabindex="0" aria-label="Crompton product categories"></div>
+        </div>
+      </section>
+
+      <section class="finder-section section-wrap lime" id="find-fit" data-theme="dark" aria-labelledby="finder-title">
+        <div class="finder-image-grid" id="finder-image-grid" aria-hidden="true"></div>
+        <div class="finder-radial-scrim" aria-hidden="true"></div>
+        <div class="finder-blue-glow" aria-hidden="true"></div>
+        <div class="finder-copy">
+          <div class="iris-visual" aria-hidden="true"><canvas id="iris-effect"></canvas></div>
+          <h2 id="finder-title"><span>Hi, I'm IRIS.</span> <span>Let's find what fits.</span></h2>
+        </div>
+        <div class="finder-panel">
+          <form id="finder-form" class="finder-form">
+            <label class="finder-prompt-label" for="finder-prompt">What are you looking for?</label>
+            <input id="finder-prompt" name="need" type="text" placeholder="I'm looking for a quiet ceiling fan for my bedroom..." autocomplete="off" />
+            <button class="button button-primary" type="submit" aria-label="Search products"><span class="finder-submit-label">Find my product</span><svg class="finder-submit-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m16 16 4.2 4.2"></path></svg></button>
+          </form>
+          <div class="prompt-list" aria-label="Suggested prompts">
+            <button type="button" class="prompt-chip" data-prompt="Help me find a ceiling fan.">Help me find a ceiling fan</button>
+            <button type="button" class="prompt-chip" data-prompt="I need lighting for my living room.">I need living room lighting</button>
+            <button type="button" class="prompt-chip" data-prompt="Help me choose a water heater.">Help me choose a water heater</button>
+            <button type="button" class="prompt-chip" data-prompt="Find appliances for my kitchen.">Find kitchen appliances</button>
+          </div>
+          <div id="finder-flow" class="finder-flow" aria-live="polite" hidden></div>
+        </div>
+      </section>
+
+      <section class="shop-section section-wrap" id="shop">
+        <div id="product-shelves" class="product-shelves"></div>
+      </section>
+
+      <section class="experience-section section-wrap" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading-row experience-heading">
+          <div class="section-intro">
+            <h2 id="experience-title"><span>Experience Crompton,</span><br />right where you live.</h2>
+          </div>
+        </div>
+        <div class="room-explorer">
+          <div class="room-image-stage">
+            <div class="room-image-viewport">
+              <div class="room-image-wrap" id="room-image-panel" role="tabpanel" aria-labelledby="room-tab-living">
+                <img id="room-image" src="" alt="" loading="lazy" />
+                <div id="room-hotspots" class="room-hotspots"></div>
+              </div>
+            </div>
+            <div class="room-explore-hint" id="room-explore-hint" aria-hidden="true">
+              <span class="room-explore-arrow">‹</span><span>Swipe left or right to explore</span><span class="room-explore-arrow">›</span>
+            </div>
+            <aside id="room-product" class="room-product" aria-live="polite" hidden></aside>
+            <div class="room-selector" id="room-selector" role="tablist" aria-label="Choose a room"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="brand-stats section-wrap" aria-labelledby="brand-stats-title">
+        <div class="wax-seal-mount" id="brand-wax-seal" aria-label="Crompton wax seal"></div>
+        <h2 id="brand-stats-title"><span>India’s No.1</span><span>Ceiling Fan Brand</span></h2>
+        <div class="brand-stats-grid">
+          <article class="brand-stat">
+            <img src="/Schbang-assignment/assets/stats-hammer.png" alt="" aria-hidden="true" />
+            <strong>2 sec</strong><p>1 fan sold every 2 seconds</p>
+          </article>
+          <article class="brand-stat">
+            <img src="/Schbang-assignment/assets/stats-fan.png" alt="" aria-hidden="true" />
+            <strong>4000+</strong><p>Products across our portfolio</p>
+          </article>
+          <article class="brand-stat">
+            <img src="/Schbang-assignment/assets/stats-tria.png" alt="" aria-hidden="true" />
+            <strong>10Cr+</strong><p>Households across India</p>
+          </article>
+        </div>
+      </section>
+
+      <div id="scroll-highlight-mount"></div>
+
+      <section class="care-section section-wrap" id="care" aria-labelledby="care-title">
+        <div class="care-intro section-intro">
+          <h2 id="care-title">We're here when you need us.</h2>
+          <p>From finding a product to getting the right support after purchase, we're here to help.</p>
+        </div>
+        <div class="care-layout">
+          <div id="care-links" class="care-links"></div>
+          <div class="store-locator-column">
+            <div class="store-map-preview" aria-label="Map preview showing Crompton store locations" role="img">
+              <svg viewBox="0 0 640 300" aria-hidden="true" focusable="false"><path class="map-block" d="M0 0h640v300H0z"/><path class="map-road" d="M-20 70 160 40l110 55 140-28 260 46M-10 245l145-70 118 42 130-97 130 51 145-69M90-20l45 112-29 104 66 124M340-15l-18 78 60 91-31 88 52 82M526-10l-43 81 30 90-38 152"/><path class="map-road map-road-major" d="M-20 160 145 139l130 35 137-90 109 40 145-34M250-20l20 95-21 82 47 76-13 88"/><circle class="map-pin-shadow" cx="382" cy="139" r="23"/><path class="map-pin" d="M382 115c-13 0-23 10-23 23 0 17 23 43 23 43s23-26 23-43c0-13-10-23-23-23zm0 31a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"/></svg>
+              <span class="map-preview-label">Crompton stores</span>
+            </div>
+            <form id="store-form" class="store-form">
+              <h3>Find a store near you</h3>
+              <label for="store-location">Enter city, state or PIN code</label>
+              <div class="store-input-row">
+                <input id="store-location" name="location" type="text" placeholder="Enter city, state or PIN code" autocomplete="postal-code" required />
+                <button class="button button-primary" type="submit">Find us</button>
+              </div>
+              <p id="store-status" class="form-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top section-wrap">
+        <div class="footer-brand-column">
+          <a class="brand footer-brand" href="#top" aria-label="Crompton home">
+            <img src="https://www.crompton.co.in/cdn/shop/files/FINAL_LOGO_crompton_new.webp?width=220" alt="Crompton" width="156" height="42" loading="lazy" />
+          </a>
+          <p>Thoughtful products for the little moments that make a house feel like home.</p>
+          <div class="social-links" id="social-links" aria-label="Crompton social links"></div>
+        </div>
+        <div class="footer-links" id="footer-links"></div>
+        <form id="newsletter-form" class="newsletter-form">
+          <h2>Stay connected with Crompton.</h2>
+          <p>Subscribe to receive the latest updates, products and insights.</p>
+          <label for="newsletter-email">Email address</label>
+          <div class="newsletter-input-row">
+            <input id="newsletter-email" name="email" type="email" placeholder="Enter your email address" autocomplete="email" required />
+            <button class="button button-primary" type="submit">Subscribe</button>
+          </div>
+          <p id="newsletter-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+      <div class="footer-bottom section-wrap">
+        <span>© 2026 Crompton Greaves Consumer Electricals Limited.</span>
+        <div class="legal-links">
+          <a href="https://www.crompton.co.in/pages/privacy-notice" target="_blank" rel="noopener noreferrer">Privacy notice</a>
+          <a href="https://www.crompton.co.in/pages/terms-of-service" target="_blank" rel="noopener noreferrer">Terms of service</a>
+          <a href="https://www.crompton.co.in/" target="_blank" rel="noopener noreferrer">Official Crompton website</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title">
+      <div class="dialog-head">
+        <h2 id="search-title">Search Crompton</h2>
+        <button id="close-search" class="icon-button" type="button" aria-label="Close search">×</button>
+      </div>
+      <label for="site-search">Search products and categories</label>
+      <input id="site-search" type="search" placeholder="What are you looking for?" autocomplete="off" />
+      <div id="search-results" class="search-results" aria-live="polite"></div>
+    </dialog>
+
+    <dialog id="mobile-dialog" class="mobile-dialog" aria-labelledby="mobile-title">
+      <div class="dialog-head">
+        <h2 id="mobile-title">Explore Crompton</h2>
+        <button id="close-mobile-menu" class="icon-button" type="button" aria-label="Close navigation">×</button>
+      </div>
+      <nav id="mobile-links" class="mobile-links" aria-label="Mobile navigation"></nav>
+    </dialog>
+
+    <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+  </body>
+</html>
